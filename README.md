@@ -16,7 +16,7 @@ Open [the local preview](http://127.0.0.1:8765/). Stop the server with Control-C
 
 | Content | Files |
 | --- | --- |
-| About, selected publications, honors | `docs/index.html` and `docs/assets/publications/*.bib` |
+| About and selected publications | `docs/index.html` and `docs/assets/publications/*.bib` |
 | Game banners and destinations | `docs/game-design/index.html` and `docs/assets/games/` |
 | Artist statement, gallery order and descriptions | `docs/photography/index.html` |
 | Gallery crops and full-resolution lightbox images | `docs/assets/photos/preview-*.jpg` and `portrait-*.jpg` |
@@ -50,4 +50,4 @@ The repository has no custom domain file or deployment workflow. Test the Pages 
 
 - The earlier `strong-tact.github.io` link returned 404. The banner opens the [Dice Adventure Competition](https://hmt-games.github.io/).
 - The [FDG 2025 awards list](https://fdg2025.org/BestPaperAwards.html) identifies the Games Pedagogy & Games Beyond Entertainment category. That site returned a certificate error during testing. The homepage uses the [Teachable AI Lab award record](https://tail.cc.gatech.edu/publications/zhang-fdg-2025/). The paper appears under its final published title, which differs from the earlier title in the original CV.
-- The other papers are [Vertical Farm](https://tail.cc.gatech.edu/publications/li-hai-2025/) and [Toward a Framework for Characterizing Teaming Difficulties in Cooperative Video Games](https://ojs.aaai.org/index.php/AAAI-SS/article/view/35565). The 2024 honors come from the existing CV and resume.
+- The other papers are [Vertical Farm](https://tail.cc.gatech.edu/publications/li-hai-2025/) and [Toward a Framework for Characterizing Teaming Difficulties in Cooperative Video Games](https://ojs.aaai.org/index.php/AAAI-SS/article/view/35565).

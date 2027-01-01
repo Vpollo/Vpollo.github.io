@@ -139,19 +139,20 @@ footer { background: #000; }
 }
 .bio p + p { margin-top: .75rem; }
 .portrait { grid-area: portrait; width: 100%; }
+.publications { padding-bottom: clamp(24px, 4vw, 56px); }
 .home h2 {
   font-size: clamp(1.75rem, 3.2vw, 2.375rem);
   letter-spacing: -.035em;
   margin-bottom: 1.35rem;
 }
-.paper, .honors li {
+.paper {
   display: grid;
   grid-template-columns: 15% 1fr;
   gap: 1rem;
   border-top: 1px solid var(--line);
   padding: 1.75rem 0;
 }
-.venue, .honors time {
+.venue {
   padding-top: .1em;
   font: 600 1.125rem/1.5 var(--heading);
 }
@@ -171,7 +172,7 @@ footer { background: #000; }
 }
 .home h3 a { text-decoration: none; }
 .home h3 a:hover { text-decoration: underline; }
-.paper p, .honors p { color: #d3dae0; }
+.paper p { color: #d3dae0; }
 .paper strong { color: white; font-weight: 550; }
 .paper .conference { font-style: italic; color: var(--muted); }
 .paper-links {
@@ -191,10 +192,6 @@ footer { background: #000; }
   text-decoration: none;
 }
 .award:hover { text-decoration: underline; }
-.honors { margin: 3.25rem 0 5rem; }
-.honors ul { list-style: none; padding: 0; }
-.honors li { padding: 1.4rem 0; }
-.honors h3 { font-size: 1.25rem; margin-bottom: .25rem; }
 
 /* Games */
 .games h1, .exhibition h1, .documents h1 { letter-spacing: -.06em; }
@@ -343,8 +340,8 @@ html:has(dialog[open]) { overflow: hidden; }
     font-size: 1rem;
   }
   .greeting h1 { font-size: clamp(1.875rem, 4.5vw, 2.25rem); }
-  .paper, .honors li { grid-template-columns: 16% 1fr; }
-  .venue, .honors time { font-size: 1rem; }
+  .paper { grid-template-columns: 16% 1fr; }
+  .venue { font-size: 1rem; }
   .statement { grid-template-columns: 34% 1fr; gap: 3%; }
 }
 @media (max-width: 620px) {
@@ -357,10 +354,9 @@ html:has(dialog[open]) { overflow: hidden; }
   .greeting h1 { font-size: clamp(1.6rem, 8.3vw, 2.75rem); }
   .portrait { width: min(58%, 210px); margin-inline: auto; }
   .home h2 { margin-bottom: 1.25rem; }
-  .paper, .honors li { grid-template-columns: 1fr; gap: .6rem; padding: 1.5rem 0; }
+  .paper { grid-template-columns: 1fr; gap: .6rem; padding: 1.5rem 0; }
   .venue time { display: inline; }
   .paper-links { gap: .75rem 1rem; }
-  .honors { margin-block: 2.5rem 3rem; }
   .exhibition .wrap { padding-block: 35px; }
   .gallery { grid-template-columns: 1fr; gap: 16px; margin-top: 40px; }
   .gallery a { aspect-ratio: 328/264; }
